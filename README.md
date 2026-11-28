@@ -98,8 +98,27 @@ The primary objective is to demonstrate a reproducible applied ML workflow: data
 ```text
 rl-trading-applied-ml/
 │
-├── api/
-│   └── __init__.py
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+│
+├── artifacts/
+│   └── ppo_experiment_4/
+│       └── seed_7/
+│           ├── metadata.json
+│           └── ppo_trading.zip
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│       └── scaler.json
+│
+├── results/
+│
+├── scripts/
+│   ├── download_data.py
+│   ├── prepare_data.py
+│   └── validate_data.py
 │
 ├── src/
 │   └── rl_trading/
@@ -113,38 +132,34 @@ rl-trading-applied-ml/
 │       ├── predict.py
 │       └── risk_adjusted_env.py
 │
-├── scripts/
-│   ├── download_data.py
-│   ├── prepare_data.py
-│   └── validate_data.py
-│
 ├── tests/
+│   ├── test_data.py
 │   ├── test_env.py
 │   ├── test_features.py
 │   ├── test_metrics.py
 │   └── test_predict.py
 │
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── artifacts/
-│   └── ppo_experiment_4/
-│       └── seed_7/
-│           ├── metadata.json
-│           └── ppo_trading.zip
-│
-├── results/
-│
-├── .github/
-│   └── workflows/
-│
-├── Dockerfile
 ├── .dockerignore
+├── .gitignore
+├── Dockerfile
 ├── pyproject.toml
+├── requirements.txt
 ├── README.md
+│
 ├── train.py
+├── train_multi_seed.py
+├── train_exploration_experiment.py
+├── train_experiment_2.py
+├── train_experiment_3.py
+├── train_experiment_4.py
+│
 ├── evaluate.py
+├── evaluate_multi_seed.py
+├── evaluate_entropy_experiment.py
+├── evaluate_experiment_2.py
+├── evaluate_experiment_3.py
+├── evaluate_experiment_4.py
+│
 └── walk_forward.py
 ```
 
