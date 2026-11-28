@@ -1,0 +1,30 @@
+{
+  "feature_columns": [
+    "return_1d",
+    "return_5d",
+    "intraday_range",
+    "close_open_return",
+    "log_volume",
+    "volume_change_5d",
+    "volatility_10d"
+  ],
+  "mean": {
+    "return_1d": 0.0011368326501845641,
+    "return_5d": 0.005575726694384336,
+    "intraday_range": 0.020105947328258482,
+    "close_open_return": 0.0003096525805485065,
+    "log_volume": 19.07316124535692,
+    "volume_change_5d": 0.09754688178981884,
+    "volatility_10d": 0.01600441959272109
+  },
+  "scale": {
+    "return_1d": 0.017950714857366185,
+    "return_5d": 0.038444045679687774,
+    "intraday_range": 0.012163714684088445,
+    "close_open_return": 0.01390482005404876,
+    "log_volume": 0.7483177218023848,
+    "volume_change_5d": 0.5260169915510208,
+    "volatility_10d": 0.008338724936239456
+  },
+  "fit_on": "training_split_only"
+}

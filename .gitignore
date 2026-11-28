@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.egg-info/
+.env
+.DS_Store
+
+# Generated market data
+data/raw/*
+!data/raw/.gitkeep
+
+# Keep the scaler required by the inference API
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/scaler.json
+
+# Experiment outputs
+results/*
+!results/.gitkeep
+
+# Keep only the model used by the inference API
+artifacts/*
+!artifacts/ppo_experiment_4/
+artifacts/ppo_experiment_4/*
+!artifacts/ppo_experiment_4/seed_7/
+artifacts/ppo_experiment_4/seed_7/*
+!artifacts/ppo_experiment_4/seed_7/ppo_trading.zip
+!artifacts/ppo_experiment_4/seed_7/metadata.json

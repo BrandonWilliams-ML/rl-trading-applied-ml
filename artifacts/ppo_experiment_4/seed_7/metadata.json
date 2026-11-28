@@ -1,0 +1,8 @@
+{
+    "seed": 7,
+    "total_timesteps": 100000,
+    "risk_penalty": 0.1,
+    "transaction_cost": 0.001,
+    "initial_cash": 10000.0,
+    "action_space": "continuous_target_exposure_0_to_1"
+}
